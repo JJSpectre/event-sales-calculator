@@ -1,6 +1,5 @@
 # JJSpectre
 # Event-Sales Calculator
-# Coursework project, UNC Charlotte (Fall 2026)
 
 items_sold = int(input("Enter the number of items sold: "))
 selling_price = float(input("Enter the selling price per item: $"))
