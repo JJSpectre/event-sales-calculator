@@ -2,7 +2,7 @@
 
 A Python program that tells you whether an event made money. You enter how many items were sold, the selling price, the cost per item, and any extra event expenses, and it prints a financial summary with revenue, total costs, profit, and profit margin.
 
-Built as a project for an introductory programming course at UNC Charlotte.
+Built as a Python practice project.
 
 ## How to run it
 
